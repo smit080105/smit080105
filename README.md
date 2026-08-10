@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Smit 👋
 
-<!--
-**smit080105/smit080105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack & IoT Developer | B.Tech CSE @ MIT-WPU | SWE Intern @ Shalaka Connected Devices
 
-Here are some ideas to get you started:
+- 🔭 Currently building an MQTT-based IoT sensor system — device authentication, live telemetry ingestion, and a real-time WebSocket dashboard
+- 🛠️ Stack: Node.js, Express, React, PostgreSQL, MQTT, Docker
+- 📫 Reach me: smitbhondwe3@gmail.com
+- 🔗 [LinkedIn](https://www.linkedin.com/in/smit-bhondwe-613464313/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured project
+**[iot-sensor-project](https://github.com/smit080105/iot-sensor-project)**  
+A MAC-authorized IoT device registry with real-time MQTT telemetry (temperature, humidity, accelerometer, gyroscope), CSV-based device registration, and a live WebSocket dashboard.
+
+`Node.js` `Express` `React` `PostgreSQL` `MQTT` `WebSocket` `Docker`
