@@ -1,4 +1,4 @@
-### Hi, I'm Smit 👋
+### Hi, I'm Smit 
 
 Full-Stack & IoT Developer | B.Tech CSE @ MIT-WPU | SWE Intern @ Shalaka Connected Devices
 
